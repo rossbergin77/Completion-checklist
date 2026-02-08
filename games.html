@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html class="grad" lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Video Game Checklist</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Video Game Completion Checklist</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="games.html" class="active">Games</a>
+  <a href="about.html">About</a>
+</nav>
+
+<h2>Completion Checklist</h2>
+
+<main>
+  <div id="container">
+
+    <!-- Empty table initially -->
+    <table></table>
+
+    <button id="toggle">Add a Record</button>
+
+    <dialog>
+      <header class="modal__title">
+        <h1>Add a Game <span id="close"><i class="fa fa-close"></i></span></h1>
+      </header>
+
+      <form>
+        <div class="form-row">
+          <label for="title">Game Title</label>
+          <input type="text" id="title" name="title" required autofocus>
+        </div>
+
+        <div class="form-row">
+          <label for="genre">Game Genre</label>
+          <input type="text" id="genre" name="genre" required>
+        </div>
+
+        <div class="form-row">
+          <label for="completion">Completion %</label>
+          <input type="text" id="completion" name="completion" required>
+        </div>
+
+        <button type="submit">Add a New Game</button>
+        <button type="reset">Clear the Info</button>
+      </form>
+    </dialog>
+
+  </div>
+</main>
+
+<footer>&copy; Ross Bergin</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js"></script>
+
+<script id="game-template" type="text/x-handlebars-template">
+  {{#if this.length}}
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Genre</th>
+        <th>Completion</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each this}}
+        <tr>
+          <td>{{title}}</td>
+          <td>{{genre}}</td>
+          <td>{{completion}}%</td>
+          <td><button data-id="{{title}}">Delete</button></td>
+        </tr>
+      {{/each}}
+    </tbody>
+  {{/if}}
+</script>
+
+
+<script src="js/games.js"></script>
+</body>
+</html>

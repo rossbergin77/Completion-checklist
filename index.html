@@ -1,0 +1,60 @@
+<!doctype html>
+<html class="grad" lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Home Page</title>
+        <link rel ="stylesheet" href ="css/lightgallery-bundle.min.css">
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body>
+        <header>
+            <h1>Video Game Completion Checklist</h1>
+        </header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="games.html">Games</a>
+            <a href="about.html">About</a>
+        </nav>
+        <main>
+            <h2>Welcome to My Video Game Completion Checklist!</h2>
+            <figure>
+                <img src="Images/gaming/gaming.jpg" width="400" height="300" alt="Gaming Image" />
+            </figure>
+            <p>
+                This website is designed to help you keep track of the video games you have completed, are currently
+                playing, or plan to play in the future.
+            </p>
+            <h3>Features:</h3>
+            <ul>
+                <li>Add games to your checklist with details like title, genre, and completion status.</li>
+                <li>Soon, you can view your progress with visual indicators for completed and in-progress games.</li>
+            </ul>
+            <p>Thanks for visiting!</p>
+            <p>Here's the date and time so you can check how long you've been gaming.</p>
+            <p id = "date"></p>
+            <p id = "time"></p>
+        </main>
+        <footer>&copy; Ross Bergin</footer>
+        <script>
+            const timer = () =>{
+                let now = new Date();
+                let curTime = now.toLocaleTimeString();
+                document.querySelector("#time").textContent = `Current Time: ${curTime}`;
+            }
+            timer();
+            setInterval(timer, 1000);
+
+           let x = new Date();
+           let day = x.getDate();
+           let year = x.getFullYear();
+           let date = x.toDateString();
+           document.querySelector("#date").textContent = `Today's Date: ${date}`;
+        </script>
+<script src="js/lightgallery.min.js"></script>
+<script src="js/lg-thumbnail.min.js"></script>
+<script src="js/lg-zoom.min.js"></script>
+<script src="js/lg-fullscreen.min.js"></script>
+<script src = "js/images.js"></script>
+    </body>
+</html>

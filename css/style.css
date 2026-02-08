@@ -1,0 +1,248 @@
+.grad {
+    min-height: 100%;
+    background-image: linear-gradient(to bottom, #cd9cf2 20%, #f6f3ff 100%);
+}
+header {
+    text-align: center;
+}
+h1 {
+    color: white;
+}
+h2 {
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+}
+nav {
+    display: flex;
+}
+nav a {
+    background-image: linear-gradient(to right, #614385 0%, #516395 51%, #614385 100%);
+    flex: 1;
+    margin: 10px;
+    padding: 7px 7px;
+    text-align: center;
+    text-transform: uppercase;
+    border-radius: 10px;
+}
+nav a:link,
+nav a:visited {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav a:active {
+    color: #150c25;
+    text-decoration: none;
+}
+
+.fa:hover {
+    opacity: 70%;
+}
+footer {
+    text-align: center;
+}
+table,td,th {
+    border: solid black 1px;
+    text-align: center;
+    color: white;
+}   
+table{
+    border-collapse: collapse;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+tr:nth-of-type(odd) {
+    background-color: #61438500;
+}
+tr:nth-of-type(even) {
+    background-color: #51639500;
+}
+figure {
+    float: right;
+    margin-right: 10%;
+}
+figcaption {
+    font-style: italic;
+}
+footer {
+    position: fixed;
+    left: 50%;
+    bottom: 0;
+    text-align: center;
+}
+#content {
+    font-family: "Times New Roman", Times, serif;
+}
+
+.custom-nav .item {
+    background-image: linear-gradient(to right, #614385 0%, #516395 51%, #614385 100%);
+    color: white !important;
+    border-radius: 10px;
+    text-transform: uppercase;
+    margin: 5px;
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+}
+.custom-nav .item:hover {
+    text-decoration: underline;
+}
+
+.ui.header {
+    color: white;
+    font-family: "Times New Roman", Times, serif;
+}
+
+.ui.violet.button {
+    background-image: linear-gradient(to right, #614385 0%, #516395 100%);
+    color: white;
+}
+.ui.violet.button:hover {
+    opacity: 0.9;
+}
+#date {
+    font-family: "Times New Roman", Times, serif;
+    text-align: left;
+    margin-left: 10%;
+}
+#time {
+    font-family: "Times New Roman", Times, serif;
+    text-align: left;
+    margin-left: 12%;
+}
+
+table button {
+    background:linear-gradient(to right, #614385 0%, #516395 100%);
+    color: white;
+	  padding: .5em;
+	  margin-top: 0em;
+}
+
+
+#toggle {
+    display: block;       
+    margin: 1rem auto;    
+    padding: 0.6em 1em;
+    background: linear-gradient(to right, #614385 0%, #516395 100%);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+form {
+  flex: 1;
+}
+
+form {
+  border: linear-gradient(to right, #614385 0%, #516395 100%);
+  padding: 1em;
+}
+
+.form-row {
+  display: flex;
+}
+
+.form-row>label {
+  flex: 0 1 30%;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+form input,
+form select {
+  flex: 2;
+  padding: 0.5em;
+  margin-bottom: 1em;
+}
+
+
+form button {
+  padding: 1em;
+  background:linear-gradient(to right, #614385 0%, #516395 100%);
+  color: white;
+  border: 0;
+  margin-top: 1em;
+}
+
+dialog {
+	  border-radius: 10px;
+      background:linear-gradient(to bottom, #cd9cf2 20%, #f6f3ff 100%);
+      box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.2);
+      width: 600px;
+      padding: 2em;
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, .7);
+}
+
+dialog .modal__title {
+  margin: 0;
+  padding: 1rem;
+  border-bottom: 1px solid white;
+  background:linear-gradient(to right, #614385 0%, #516395 100%);
+  color: white;
+}
+
+dialog .fa-close {
+	float: right;
+}
+
+.animate {
+  animation-name: changeColour;
+  animation-duration: .5s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes changeColour {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+.animate2 {
+  animation-name: restoreColour;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+
+
+@keyframes restoreColour {
+  0% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate3 {
+  animation-name: highlightRow;
+  animation-duration: 0.5s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes highlightRow {
+  0% { background-color: #fefdfb; }
+  100% { background-color: transparent; }
+}
+
+ 
+#gallery a:not(:first-child) {
+    display: none;
+}
+
+figcaption {
+    text-align: center;
+    font-size: 1.2em;
+    margin-top: 0.5em;
+}

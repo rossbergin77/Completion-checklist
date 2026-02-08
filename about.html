@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>About Page</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/css/lightgallery-bundle.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.2/dist/semantic.min.css" />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body class="grad">
+        <div class="ui container">
+            <header class="ui header center aligned">
+                <h1 class="ui header">Video Game Completion Checklist</h1>
+            </header>
+
+            <nav class="custom-nav">
+                <a class="item" href="index.html">Home</a>
+                <a class="item" href="games.html">Games</a>
+                <a class="item active" href="about.html">About</a>
+            </nav>
+
+            <main class="ui grid">
+                <div class="eight wide column">
+                    <h2 class="ui header">About This Website</h2>
+                    <p>
+                        My name is Ross Bergin and I am a second-year student at SETU Waterford. 
+                        I created this website as I am passionate about playing video games and wanted to create somewhere 
+                        that i could keep track of my progress as well as games I have already played.
+
+                    </p>
+                    <p>
+                        I created this website as part of my assignment for the Web Development module in SETU. The purpose of
+                        this website is to allow users to keep track of the video games they have completed as well as those
+                        they are currently playing or plan to play in the future.
+                    </p>
+
+                    <form class="ui form" action="#" method="post">
+                        <h3 class="ui dividing header">What's Your Favourite Game?</h3>
+
+                        <div class="field">
+                            <label for="userGame">Favourite Game</label>
+                            <input
+                                type="text"
+                                id="userGame"
+                                name="userGame"
+                                placeholder="Enter your favourite game"
+                                required />
+                        </div>
+
+                        <div class="field">
+                            <label for="userGenre">Genre</label>
+                            <input
+                                type="text"
+                                id="userGenre"
+                                name="userGenre"
+                                placeholder="e.g. RPG, FPS, Strategy"
+                                required />
+                        </div>
+                        <button type="button" class="ui violet button">Submit</button>
+                    </form>
+                </div>
+                    <div class="eight wide column">
+                       <section id="gallery">
+    <a href="images/eldenring.jpg" data-lg-size="600-600">
+        <img alt="Elden Ring" src="images/eldenring.jpg" width = "600" height = "300">
+    </a>
+    <a href="images/sekiro.jpg" data-lg-size="300-300">
+        <img alt="Sekiro" src="images/sekiro.jpg">
+    </a>
+    <a href="images/Minecraft.jpg" data-lg-size="300-300">
+        <img alt="Minecraft" src="images/Minecraft.jpg">
+    </a>
+</section>
+<figcaption>Gallery of my Favourite Games</figcaption>
+                </div>        
+            </main>
+            <footer>&copy; Ross Bergin</footer>
+        </div>
+        <script>
+            const feedback = document.querySelector(".ui.violet.button");
+            feedback.addEventListener('click', () => {
+                alert("Thank you for your feedback!");
+            });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/lightgallery.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/thumbnail/lg-thumbnail.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/zoom/lg-zoom.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.2/plugins/fullscreen/lg-fullscreen.umd.js"></script>
+<script src = "js/images.js"></script>
+    </body>
+</html>
